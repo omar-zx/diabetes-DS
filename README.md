@@ -2,9 +2,10 @@
 
 ISD211 Final Project · Data Science Program · Future University in Egypt
 
-**Team:** _(Omar Mostafa – 20241581)_, _(Omar Sameh – 20244056)_, _(Ahmed Khater – 20242271)_
+Team: (Omar Mostafa – 20241581), (Omar Sameh – 20244056), (Ahmed Khater – 20242271)
 
-**Google Colab notebook:** _(paste the "Anyone with the link can view" Colab link here)_
+**Google Colab notebook:** _(https://colab.research.google.com/drive/1YT7KkWPTPKp1xSX0GaoB8kPXt9KV3j7F?usp=sharing)
+**GitHub**(https://github.com/omar-zx/diabetes-DS)__
 
 ## Project summary
 We apply the full data science workflow to the **Pima Indians Diabetes Database**
