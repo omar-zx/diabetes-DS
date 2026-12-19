@@ -2,7 +2,7 @@
 
 ISD211 Final Project · Data Science Program · Future University in Egypt
 
-**Team:** _(name 1 – ID)_, _(name 2 – ID)_, _(name 3 – ID)_
+**Team:** _(Omar Mostafa – 20241581)_, _(Omar Sameh – 20244056)_, _(Ahmed Khater – 20242271)_
 
 **Google Colab notebook:** _(paste the "Anyone with the link can view" Colab link here)_
 
